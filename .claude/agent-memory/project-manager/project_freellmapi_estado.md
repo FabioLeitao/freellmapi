@@ -50,4 +50,6 @@ Próximos passos da rodada 8:
 3. Gestão do PM pendente: F0.3 (#10, proteção do main — confirmação do operador), F0.8 (#14, fechar PR #6), G0.1 (#29, P2 depende da M1.2).
 4. Não fechar a rodada antes de medir o custo e publicar o evento.
 
+**Atualização 28/nov — 8 PRs de testes parados no CI:** o QA entregou #38 (M1.3), #39 (M2.1), #40 (F0.10), #41 (F0.5), #42 (M1.4), #43 (M1.5), #44 (M1.6) e #45 (M1.7). Todos voltaram ao autor na prechecagem: o Actions do fork não registra runs de `pull_request`, só `push` em `main` (mesmo padrão do #37, que o operador mesclou manualmente). Eventos `coordenacao` registrados nas 8 issues. Decisão pedida ao operador: verificar o Actions, autorizar CI local como evidência ou mesclar manualmente. Nenhum revisor chamado.
+
 **Atualização 28/nov (parada revogada pelo operador):** F0.8 executada — PR #6 fechada com comentário apontando o destino de cada item (M2.1 #16, M1.1 #3/#2118, M1.2 #4/#37, M1.3 #15, M2.2 #5/P2, M4.1 #23, M4.2 #24, F0.1); branches `feature/epic-fixes`, `-2`, `-final` e `all-fixes-epic` aposentados, não apagados. Evento `coordenacao` na #14. Issue #14 segue aberta porque as substitutas M1.2 e M2.1 ainda não têm PR de código mesclado. Termos oficiais (M3.2) comitados como controle exclusivo do fork em `7a31065d`.
