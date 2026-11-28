@@ -24,3 +24,14 @@
   `error.cause`/header nesse caso. AM1.2-2 lê a causa observável da resposta
   (`error.cause ?? error.code ?? X-Block-Cause`) em vez de fixar `no_vision_key`.
   Decisão pendente do arquiteto sobre o item AM1.2-2.
+- Rodada 8 (M1.4/M1.5/M1.6/M1.7): `prechecagem.py <PR>` acusa "commit não tem
+  CI" neste fork porque o GitHub não registra runs de `pull_request` (só `push`
+  em `main`). Não criar commit vazio só para provocar CI: isso muda o SHA e
+  invalida o gate "no SHA exato". Registrar a observação no PR/evento e seguir.
+- Item de documentação já entregue no `main` (ex.: AM1.6-4, README do fork) é
+  teste `it` comum, nunca `pendente`: marca estrita quebra quando o teste passa
+  antes do dev. Decisão explicada no PR e no teste, não silenciosa.
+- Para provar que um teste pendente falha pelo motivo certo: trocar `pendente(`
+  por `it(` com `edit`/`replaceAll`, rodar só o arquivo, ler o `AssertionError`,
+  restaurar. Cuidado: `replaceAll` também pega o `it` legítimo — restaurar esse
+  depois. Nunca `sed -i` (o harness barra), use a ferramenta `edit`.
